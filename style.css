@@ -1,0 +1,349 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* =======================
+   HEADER
+======================= */
+
+.topo{
+    background:#000;
+    color:#fff;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    padding:20px 5%;
+}
+
+.imgl{
+    width:90px;
+}
+
+.imgl img{
+    width:100%;
+    height:auto;
+}
+
+.cardn h1{
+    font-size:2rem;
+}
+
+.menu{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.mn a{
+    text-decoration:none;
+    color:#000;
+    background:#fff;
+
+    padding:10px 16px;
+    border-radius:6px;
+
+    transition:all .3s ease;
+}
+
+.mn a:hover{
+    transform:translateY(-5px);
+    background:#8b8b8b;
+}
+
+/* =======================
+   HERO
+======================= */
+
+.bemv{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    gap:30px;
+
+    padding:40px 20px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,.6),
+        rgba(0,0,0,.6)
+    ),
+    url("Schorem-haarsnijder-barbier-chairs-and-cabinet1.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.bemvh1{
+    color:#fff;
+}
+
+.bemvh1 h1{
+    font-size:clamp(2.5rem,6vw,4.5rem);
+}
+
+.barr{
+    color:#8b8b8b;
+    -webkit-text-stroke:1px #fff;
+}
+
+.bemvh2{
+    color:#fff;
+}
+
+.bemvh2 h2{
+    font-size:clamp(1.2rem,3vw,2rem);
+}
+
+.bemva a{
+    display:inline-block;
+
+    text-decoration:none;
+    color:#000;
+    background:#fff;
+
+    padding:18px 30px;
+    border-radius:8px;
+
+    transition:all .3s ease;
+}
+
+.bemva a:hover{
+    background:#8b8b8b;
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+/* =======================
+   SOBRE
+======================= */
+
+.sob{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:80px;
+
+    padding:80px 5%;
+}
+
+.sobh1{
+    max-width:500px;
+}
+
+.sobh1 h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.sobh1 p{
+    line-height:1.7;
+    font-size:1.1rem;
+}
+
+.sobimg{
+    max-width:500px;
+}
+
+.sobimg img{
+    border-radius:12px;
+}
+
+/* =======================
+   MAPA
+======================= */
+
+.map{
+    background:#000;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    padding:60px 20px;
+}
+
+.mapt{
+    color:#fff;
+    text-align:center;
+
+    max-width:900px;
+
+    margin-bottom:40px;
+}
+
+.mapt h2{
+    font-size:2rem;
+}
+
+.mapimg img{
+    border-radius:15px;
+
+    transition:all .4s ease;
+}
+
+.mapimg img:hover{
+    transform:scale(1.03);
+}
+
+/* =======================
+   CTA
+======================= */
+
+.cta{
+    width:90%;
+    max-width:900px;
+
+    margin:80px auto;
+
+    padding:40px 20px;
+
+    background:#000;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.cmd{
+    color:#fff;
+    margin-bottom:40px;
+}
+
+.cmd h1{
+    font-size:clamp(2rem,4vw,3rem);
+}
+
+.cont a{
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#fff;
+    color:#000;
+
+    padding:16px 30px;
+
+    border-radius:8px;
+
+    transition:all .3s ease;
+}
+
+.cont a:hover{
+    background:#8b8b8b;
+    transform:translateY(-5px);
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+.rdp{
+    background:#000;
+    color:#fff;
+
+    text-align:center;
+
+    padding:25px;
+}
+
+.rdp p:first-child{
+    margin-bottom:10px;
+}
+
+/* =======================
+   FONTES
+======================= */
+
+h1{
+    font-family:"Limelight";
+}
+
+h2{
+    font-family:"Playfair Display";
+}
+
+p{
+    font-family:"Quicksand";
+}
+
+a{
+    font-family:"Lato";
+}
+
+/* =======================
+   RESPONSIVIDADE
+======================= */
+
+@media(max-width:900px){
+
+    .sob{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+
+    .sobimg{
+        max-width:350px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .topo{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .menu{
+        justify-content:center;
+    }
+
+    .bemvh1 h1{
+        font-size:2.5rem;
+    }
+
+    .bemvh2 h2{
+        font-size:1.2rem;
+    }
+
+    .mapt h2{
+        font-size:1.5rem;
+    }
+
+    .cmd h1{
+        font-size:1.8rem;
+    }
+
+}
